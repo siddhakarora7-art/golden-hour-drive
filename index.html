@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Golden Hour Drive</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#0b4f3c">
+<link rel="stylesheet" href="lib/font.css">
+<link rel="stylesheet" href="css/game.css">
+<script type="importmap">{"imports":{"three":"./lib/three.module.js"}}</script>
+<meta name="description" content="Chase the sunset in cars, superbikes and boats, with anyone you can imagine beside you.">
+<meta property="og:title" content="Golden Hour Drive"><meta property="og:description" content="Chase the sunset in cars, superbikes and boats, with anyone you can imagine beside you."><meta property="og:type" content="website"><meta property="og:url" content="https://siddhakarora7-art.github.io/golden-hour-drive/">
+<link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png"><link rel="manifest" href="app.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Golden Hour">
+</head>
+<body>
+<canvas id="view" tabindex="0" aria-label="The road ahead"></canvas>
+<div class="lb a"></div><div class="lb b"></div>
+
+<div id="hud" class="off">
+  <div id="clock"><b id="ctime">19:10</b><span id="cseason">Autumn</span></div>
+  <div id="place" class="plate"></div>
+  <div id="chase" class="plate" hidden></div>
+  <div id="radio" style="opacity:0"></div>
+  <canvas id="mini" aria-label="Small map"></canvas>
+  <div id="nitro" aria-label="Nitro left"><b>Nitro</b><kbd>N</kbd><div><i id="nbar"></i></div></div>
+  <div id="dash" aria-label="Speedometer"></div>
+  <div id="chain"><b id="cpts">0</b><em id="cmul">×1</em><span id="cname"></span><div id="cbar"><div id="cline"><i></i></div></div></div>
+  <div id="rw" hidden>Rewinding</div>
+  <div id="hints" style="opacity:0"></div>
+  <div id="lvl"><span id="ln">Level 1</span><div><i id="lb"></i></div></div>
+</div>
+<div id="touch"><div id="pad"><i></i></div></div>
+<div id="over" style="position:fixed;inset:0;pointer-events:none;z-index:8">
+  <div id="toast"></div>
+  <div id="say" role="log" aria-live="polite"><div class="face"></div><div><b></b><p></p></div></div>
+  <form id="talkbar" hidden onsubmit="return false"></form>
+</div>
+<section id="moment" class="plate" hidden aria-live="polite"></section>
+<section id="title" class="plate" hidden></section>
+<section id="menu" class="plate" hidden aria-label="Menu"><div id="tabs" role="tablist"></div><div id="body"></div><div id="foot"></div></section>
+<section id="views" class="plate" hidden aria-label="Choose a view"></section>
+<section id="photo" class="plate" hidden aria-label="Photo mode"></section>
+<div id="shot" hidden></div>
+<div id="flash"></div>
+
+<div id="load"><div class="plate"><h1>Golden Hour<br>Drive</h1><div id="bar"><i></i></div><div id="loadmsg" role="status">Starting</div></div></div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
